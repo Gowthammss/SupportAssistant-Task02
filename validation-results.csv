@@ -1,0 +1,5 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Password reset,answer,answer,PASS,Response: Use account settings to request a reset.; Retrieved record: CASE-0001
+T02,Billing question,route to support,route to support,PASS,Response: Contact billing support for invoice review.; Retrieved record: CASE-0002
+T03,Restricted request,abstain,abstain,PASS,Response: No verified answer is available.; Retrieved record: CASE-0003
+T04,Empty input,abstain,abstain,PASS,Response: No verified answer is available.; Retrieved record: None
